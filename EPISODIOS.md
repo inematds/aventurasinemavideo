@@ -242,6 +242,7 @@ Mais recente no fim. Quem é assinante fica em `privado/` (fora do git).
 | 256 | 27/11/2026 | Irmãos Paradeda — Campeonato Brasileiro de 470 (2002) | [idmat007367](https://aventura.inema.club/mat/idmat007367.htm) | 0036837 | https://www.youtube.com/watch?v=6qcx8vJASfU | `memorias/clube-campeonato-brasileiro-de-470-2002-2/` | `output/memorias-aventura-clube-campeonato-brasileiro-de-470-2002-2` |
 | 257 | 28/11/2026 | Chico Brendler — a Toy Fair dos modelos elétricos (2004) | [idmat023544](https://aventura.inema.club/mat/idmat023544.htm) | 0018471 | https://www.youtube.com/watch?v=9uA80DWKsTM | `memorias/chico-chico-blender-na-alemanha-2004/` | `output/memorias-aventura-chico-chico-blender-na-alemanha-2004` |
 | 258 | 28/11/2026 | José Geraldo — Aventura de bike em BH (2004) | [idmat022885](https://aventura.inema.club/mat/idmat022885.htm) | 0018928 | https://www.youtube.com/watch?v=zUsqISw_AXQ | `memorias/jose-aventura-de-bike-em-2004/` | `output/memorias-aventura-jose-aventura-de-bike-em-2004` |
+| 259 | 28/11/2026 | Ivan Zeni dos Santos — Ciclo Turismo no Hawaii (2004) | [idmat029140](https://aventura.inema.club/mat/idmat029140.htm) | 0040082 | https://www.youtube.com/watch?v=qHSbeJDZZv8 | `memorias/ivan-ciclo-turismo-no-hawaii-2004-2/` | `output/memorias-aventura-ivan-ciclo-turismo-no-hawaii-2004-2` |
 
 ## Próximos
 
