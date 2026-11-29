@@ -244,6 +244,7 @@ Mais recente no fim. Quem é assinante fica em `privado/` (fora do git).
 | 258 | 28/11/2026 | José Geraldo — Aventura de bike em BH (2004) | [idmat022885](https://aventura.inema.club/mat/idmat022885.htm) | 0018928 | https://www.youtube.com/watch?v=zUsqISw_AXQ | `memorias/jose-aventura-de-bike-em-2004/` | `output/memorias-aventura-jose-aventura-de-bike-em-2004` |
 | 259 | 28/11/2026 | Ivan Zeni dos Santos — Ciclo Turismo no Hawaii (2004) | [idmat029140](https://aventura.inema.club/mat/idmat029140.htm) | 0040082 | https://www.youtube.com/watch?v=qHSbeJDZZv8 | `memorias/ivan-ciclo-turismo-no-hawaii-2004-2/` | `output/memorias-aventura-ivan-ciclo-turismo-no-hawaii-2004-2` |
 | 261 | 29/11/2026 | Esporte Aventura — Pólo de Aventura no Vale do Rio das Antas (2003) | [idmat021899](https://aventura.inema.club/mat/idmat021899.htm) | 0039327 | https://www.youtube.com/watch?v=Rf3nmZlZSIw | `memorias/esporte-polo-de-aventura-2004/` | `output/memorias-aventura-esporte-polo-de-aventura-2004` |
+| 262 | 29/11/2026 | Na Lama — Expedição Uyuni (2006) | [idmat078096](https://aventura.inema.club/mat/idmat078096.htm) | 0067074 | https://www.youtube.com/watch?v=8SbcGmEf8YM | `memorias/na-expedicao-uyuni-de-brasil-2006/` | `output/memorias-aventura-na-expedicao-uyuni-de-brasil-2006` |
 
 ## Próximos
 
