@@ -245,6 +245,7 @@ Mais recente no fim. Quem é assinante fica em `privado/` (fora do git).
 | 259 | 28/11/2026 | Ivan Zeni dos Santos — Ciclo Turismo no Hawaii (2004) | [idmat029140](https://aventura.inema.club/mat/idmat029140.htm) | 0040082 | https://www.youtube.com/watch?v=qHSbeJDZZv8 | `memorias/ivan-ciclo-turismo-no-hawaii-2004-2/` | `output/memorias-aventura-ivan-ciclo-turismo-no-hawaii-2004-2` |
 | 261 | 29/11/2026 | Esporte Aventura — Pólo de Aventura no Vale do Rio das Antas (2003) | [idmat021899](https://aventura.inema.club/mat/idmat021899.htm) | 0039327 | https://www.youtube.com/watch?v=Rf3nmZlZSIw | `memorias/esporte-polo-de-aventura-2004/` | `output/memorias-aventura-esporte-polo-de-aventura-2004` |
 | 262 | 29/11/2026 | Na Lama — Expedição Uyuni (2006) | [idmat078096](https://aventura.inema.club/mat/idmat078096.htm) | 0067074 | https://www.youtube.com/watch?v=8SbcGmEf8YM | `memorias/na-expedicao-uyuni-de-brasil-2006/` | `output/memorias-aventura-na-expedicao-uyuni-de-brasil-2006` |
+| 263 | 29/11/2026 | Sílvio Sodré — Viagem ao Uruguai IV (2006) | [idmat077459](https://aventura.inema.club/mat/idmat077459.htm) | 0063267 | https://www.youtube.com/watch?v=7yOvDQ2VJxc | `memorias/silvio-viagem-ao-uruguai-iv-2006/` | `output/memorias-aventura-silvio-viagem-ao-uruguai-iv-2006` |
 
 ## Próximos
 
