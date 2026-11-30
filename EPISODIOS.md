@@ -248,6 +248,7 @@ Mais recente no fim. Quem é assinante fica em `privado/` (fora do git).
 | 263 | 29/11/2026 | Sílvio Sodré — Viagem ao Uruguai IV (2006) | [idmat077459](https://aventura.inema.club/mat/idmat077459.htm) | 0063267 | https://www.youtube.com/watch?v=7yOvDQ2VJxc | `memorias/silvio-viagem-ao-uruguai-iv-2006/` | `output/memorias-aventura-silvio-viagem-ao-uruguai-iv-2006` |
 | 264 | 30/11/2026 | Valdez Campos e Varlei Marra — Cicloviagem de Paraty a Ouro Preto (2006) | [idmat079287](https://aventura.inema.club/mat/idmat079287.htm) | 0067791 | https://www.youtube.com/watch?v=gSXFwbO7kKw | `memorias/valdez-cicloviagem-de-paraty-a-2006/` | `output/memorias-aventura-valdez-cicloviagem-de-paraty-a-2006` |
 | 265 | 30/11/2026 | Palmeiras de Goiás — Final do Goiano de Motocross (2014) | [idmat124706](https://aventura.inema.club/mat/idmat124706.htm) | 0099774 | https://www.youtube.com/watch?v=tvZwFUVotFM | `memorias/federacao-definidos-os-campeoes-do-2014/` | `output/memorias-aventura-federacao-definidos-os-campeoes-do-2014` |
+| 266 | 30/11/2026 | Eldinei Viana — De Kia até o fim do mundo, a volta (2008) | [idmat100628](https://aventura.inema.club/mat/idmat100628.htm) | 0080660 | https://www.youtube.com/watch?v=fp8e9sQhYqU | `memorias/eldinei-de-kia-ate-o-2008/` | `output/memorias-aventura-eldinei-de-kia-ate-o-2008` |
 
 ## Próximos
 
