@@ -246,6 +246,7 @@ Mais recente no fim. Quem é assinante fica em `privado/` (fora do git).
 | 261 | 29/11/2026 | Esporte Aventura — Pólo de Aventura no Vale do Rio das Antas (2003) | [idmat021899](https://aventura.inema.club/mat/idmat021899.htm) | 0039327 | https://www.youtube.com/watch?v=Rf3nmZlZSIw | `memorias/esporte-polo-de-aventura-2004/` | `output/memorias-aventura-esporte-polo-de-aventura-2004` |
 | 262 | 29/11/2026 | Na Lama — Expedição Uyuni (2006) | [idmat078096](https://aventura.inema.club/mat/idmat078096.htm) | 0067074 | https://www.youtube.com/watch?v=8SbcGmEf8YM | `memorias/na-expedicao-uyuni-de-brasil-2006/` | `output/memorias-aventura-na-expedicao-uyuni-de-brasil-2006` |
 | 263 | 29/11/2026 | Sílvio Sodré — Viagem ao Uruguai IV (2006) | [idmat077459](https://aventura.inema.club/mat/idmat077459.htm) | 0063267 | https://www.youtube.com/watch?v=7yOvDQ2VJxc | `memorias/silvio-viagem-ao-uruguai-iv-2006/` | `output/memorias-aventura-silvio-viagem-ao-uruguai-iv-2006` |
+| 264 | 30/11/2026 | Valdez Campos e Varlei Marra — Cicloviagem de Paraty a Ouro Preto (2006) | [idmat079287](https://aventura.inema.club/mat/idmat079287.htm) | 0067791 | https://www.youtube.com/watch?v=gSXFwbO7kKw | `memorias/valdez-cicloviagem-de-paraty-a-2006/` | `output/memorias-aventura-valdez-cicloviagem-de-paraty-a-2006` |
 
 ## Próximos
 
