@@ -250,6 +250,7 @@ Mais recente no fim. Quem é assinante fica em `privado/` (fora do git).
 | 265 | 30/11/2026 | Palmeiras de Goiás — Final do Goiano de Motocross (2014) | [idmat124706](https://aventura.inema.club/mat/idmat124706.htm) | 0099774 | https://www.youtube.com/watch?v=tvZwFUVotFM | `memorias/federacao-definidos-os-campeoes-do-2014/` | `output/memorias-aventura-federacao-definidos-os-campeoes-do-2014` |
 | 266 | 30/11/2026 | Eldinei Viana — De Kia até o fim do mundo, a volta (2008) | [idmat100628](https://aventura.inema.club/mat/idmat100628.htm) | 0080660 | https://www.youtube.com/watch?v=fp8e9sQhYqU | `memorias/eldinei-de-kia-ate-o-2008/` | `output/memorias-aventura-eldinei-de-kia-ate-o-2008` |
 | 267 | 01/12/2026 | Sílvia Rodrigues — Expedição Pico da Neblina (2008) | [idmat100105](https://aventura.inema.club/mat/idmat100105.htm) | 0080256 | https://www.youtube.com/watch?v=y8KXJOCJ0MU | `memorias/silvia-expedicao-pico-da-neblina-2008/` | `output/memorias-aventura-silvia-expedicao-pico-da-neblina-2008` |
+| 268 | 01/12/2026 | Gerson Fioravante e Júlio Paulino — Rumo ao Chile (2004) | [idmat029807](https://aventura.inema.club/mat/idmat029807.htm) | 0040275 | https://www.youtube.com/watch?v=C5HKIphUEQU | `memorias/gerson-confraria-overbikers-rumo-ao-2004/` | `output/memorias-aventura-gerson-confraria-overbikers-rumo-ao-2004` |
 
 ## Próximos
 
