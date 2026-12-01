@@ -251,6 +251,7 @@ Mais recente no fim. Quem é assinante fica em `privado/` (fora do git).
 | 266 | 30/11/2026 | Eldinei Viana — De Kia até o fim do mundo, a volta (2008) | [idmat100628](https://aventura.inema.club/mat/idmat100628.htm) | 0080660 | https://www.youtube.com/watch?v=fp8e9sQhYqU | `memorias/eldinei-de-kia-ate-o-2008/` | `output/memorias-aventura-eldinei-de-kia-ate-o-2008` |
 | 267 | 01/12/2026 | Sílvia Rodrigues — Expedição Pico da Neblina (2008) | [idmat100105](https://aventura.inema.club/mat/idmat100105.htm) | 0080256 | https://www.youtube.com/watch?v=y8KXJOCJ0MU | `memorias/silvia-expedicao-pico-da-neblina-2008/` | `output/memorias-aventura-silvia-expedicao-pico-da-neblina-2008` |
 | 268 | 01/12/2026 | Gerson Fioravante e Júlio Paulino — Rumo ao Chile (2004) | [idmat029807](https://aventura.inema.club/mat/idmat029807.htm) | 0040275 | https://www.youtube.com/watch?v=C5HKIphUEQU | `memorias/gerson-confraria-overbikers-rumo-ao-2004/` | `output/memorias-aventura-gerson-confraria-overbikers-rumo-ao-2004` |
+| 269 | 01/12/2026 | Paula Fornari Nunes — Pedal Estrada da Graciosa, Morretes e Ilha do Mel (2007) | [idmat089143](https://aventura.inema.club/mat/idmat089143.htm) | 0073120 | https://www.youtube.com/watch?v=jENkbqI5eS4 | `memorias/paula-pedal-estrada-da-graciosa-2007/` | `output/memorias-aventura-paula-pedal-estrada-da-graciosa-2007` |
 
 ## Próximos
 
