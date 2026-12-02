@@ -253,6 +253,7 @@ Mais recente no fim. Quem é assinante fica em `privado/` (fora do git).
 | 268 | 01/12/2026 | Gerson Fioravante e Júlio Paulino — Rumo ao Chile (2004) | [idmat029807](https://aventura.inema.club/mat/idmat029807.htm) | 0040275 | https://www.youtube.com/watch?v=C5HKIphUEQU | `memorias/gerson-confraria-overbikers-rumo-ao-2004/` | `output/memorias-aventura-gerson-confraria-overbikers-rumo-ao-2004` |
 | 269 | 01/12/2026 | Paula Fornari Nunes — Pedal Estrada da Graciosa, Morretes e Ilha do Mel (2007) | [idmat089143](https://aventura.inema.club/mat/idmat089143.htm) | 0073120 | https://www.youtube.com/watch?v=jENkbqI5eS4 | `memorias/paula-pedal-estrada-da-graciosa-2007/` | `output/memorias-aventura-paula-pedal-estrada-da-graciosa-2007` |
 | 270 | 02/12/2026 | Edgard Batista — Ciclovida, Parte 1 (2007) | [idmat092713](https://aventura.inema.club/mat/idmat092713.htm) | 0075723 | https://www.youtube.com/watch?v=nZp9oGYKICY | `memorias/edgard-ciclovida-2007-parte-2007/` | `output/memorias-aventura-edgard-ciclovida-2007-parte-2007` |
+| 271 | 02/12/2026 | Paulo Alexandre M. — Motocross em Iati (2006) | [idmat079687](https://aventura.inema.club/mat/idmat079687.htm) | 0068078 | https://www.youtube.com/watch?v=nKCWCgkUVsA | `memorias/paulo-motocross-em-iati-no-2006/` | `output/memorias-aventura-paulo-motocross-em-iati-no-2006` |
 
 ## Próximos
 
