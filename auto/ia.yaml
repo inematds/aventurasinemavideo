@@ -31,7 +31,7 @@ etapas:
   # producao: capacidade agente; timeout em segundos.
   producao:
     tipo: assinatura
-    motor: codex
+    motor: claude
     modelo: EXECUTOR
     esforco: EXECUTOR
     capacidade: agente
@@ -40,7 +40,7 @@ etapas:
   # classificacao: capacidade visao; timeout em segundos.
   classificacao:
     tipo: assinatura
-    motor: codex
+    motor: claude
     modelo: EXECUTOR
     esforco: EXECUTOR
     capacidade: visao
