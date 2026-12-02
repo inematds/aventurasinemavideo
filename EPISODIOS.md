@@ -254,6 +254,7 @@ Mais recente no fim. Quem é assinante fica em `privado/` (fora do git).
 | 269 | 01/12/2026 | Paula Fornari Nunes — Pedal Estrada da Graciosa, Morretes e Ilha do Mel (2007) | [idmat089143](https://aventura.inema.club/mat/idmat089143.htm) | 0073120 | https://www.youtube.com/watch?v=jENkbqI5eS4 | `memorias/paula-pedal-estrada-da-graciosa-2007/` | `output/memorias-aventura-paula-pedal-estrada-da-graciosa-2007` |
 | 270 | 02/12/2026 | Edgard Batista — Ciclovida, Parte 1 (2007) | [idmat092713](https://aventura.inema.club/mat/idmat092713.htm) | 0075723 | https://www.youtube.com/watch?v=nZp9oGYKICY | `memorias/edgard-ciclovida-2007-parte-2007/` | `output/memorias-aventura-edgard-ciclovida-2007-parte-2007` |
 | 271 | 02/12/2026 | Paulo Alexandre M. — Motocross em Iati (2006) | [idmat079687](https://aventura.inema.club/mat/idmat079687.htm) | 0068078 | https://www.youtube.com/watch?v=nKCWCgkUVsA | `memorias/paulo-motocross-em-iati-no-2006/` | `output/memorias-aventura-paulo-motocross-em-iati-no-2006` |
+| 272 | 02/12/2026 | Heitor Angelo Bianchi — Desafio dos Espigões (2004) | [idmat031932](https://aventura.inema.club/mat/idmat031932.htm) | 0040323 | https://www.youtube.com/watch?v=ix0-2Auoxhs | `memorias/heitor-desafio-dos-espigoes-2004/` | `output/memorias-aventura-heitor-desafio-dos-espigoes-2004` |
 
 ## Próximos
 
