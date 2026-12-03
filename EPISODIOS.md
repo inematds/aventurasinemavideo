@@ -256,6 +256,7 @@ Mais recente no fim. Quem é assinante fica em `privado/` (fora do git).
 | 271 | 02/12/2026 | Paulo Alexandre M. — Motocross em Iati (2006) | [idmat079687](https://aventura.inema.club/mat/idmat079687.htm) | 0068078 | https://www.youtube.com/watch?v=nKCWCgkUVsA | `memorias/paulo-motocross-em-iati-no-2006/` | `output/memorias-aventura-paulo-motocross-em-iati-no-2006` |
 | 272 | 02/12/2026 | Heitor Angelo Bianchi — Desafio dos Espigões (2004) | [idmat031932](https://aventura.inema.club/mat/idmat031932.htm) | 0040323 | https://www.youtube.com/watch?v=ix0-2Auoxhs | `memorias/heitor-desafio-dos-espigoes-2004/` | `output/memorias-aventura-heitor-desafio-dos-espigoes-2004` |
 | 273 | 03/12/2026 | Eduardo Presoti — Dicas da XTZ 750 (2004) | [idmat036891](https://aventura.inema.club/mat/idmat036891.htm) | 0040678 | https://www.youtube.com/watch?v=gtk56nhLkYY | `memorias/eduardo-dicas-da-xtz-750-2004/` | `output/memorias-aventura-eduardo-dicas-da-xtz-750-2004` |
+| 274 | 03/12/2026 | Guido Beier — Expedição Deserto de Atacama (2008) | [idmat096452](https://aventura.inema.club/mat/idmat096452.htm) | 0077506 | https://www.youtube.com/watch?v=Z8ImQbxECsI | `memorias/guido-expedicao-deserto-de-atacama-2008/` | `output/memorias-aventura-guido-expedicao-deserto-de-atacama-2008` |
 
 ## Próximos
 
