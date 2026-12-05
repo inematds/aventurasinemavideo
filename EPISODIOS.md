@@ -260,6 +260,7 @@ Mais recente no fim. Quem é assinante fica em `privado/` (fora do git).
 | 275 | 03/12/2026 | Felipe Rangel — Trilha nos Campos de Cima da Serra (2001) | [idmat006357](https://aventura.inema.club/mat/idmat006357.htm) | 0036625 | https://www.youtube.com/watch?v=4jrkz8YZdvM | `memorias/felipe-trilha-nos-campos-de-2001/` | `output/memorias-aventura-felipe-trilha-nos-campos-de-2001` |
 | 276 | 05/12/2026 | Nilton Zerlin — Expedição Anhembi, 15º dia (2007) | [idmat094488](https://aventura.inema.club/mat/idmat094488.htm) | 0074470 | https://www.youtube.com/watch?v=V4M5S4zQzq8 | `memorias/nilton-expedicao-anhembi-remando-e-2008/` | `output/memorias-aventura-nilton-expedicao-anhembi-remando-e-2008` |
 | 277 | 05/12/2026 | José Gimenez — Projeto Giro 2000, resgate no Chaco (1999) | [idmat000316](https://aventura.inema.club/mat/idmat000316.htm) | 0036015 | https://www.youtube.com/watch?v=nw5Bophzt8c | `memorias/jose-projeto-giro-2000-2003/` | `output/memorias-aventura-jose-projeto-giro-2000-2003` |
+| 278 | 05/12/2026 | Marcelo Fuzinato — 9ª Expedição GAIA II (2006) | [idmat077888](https://aventura.inema.club/mat/idmat077888.htm) | 0066915 | https://www.youtube.com/watch?v=wmYS9gelV9w | `memorias/marcelo-9a-expedicao-gaia-ii-2006/` | `output/memorias-aventura-marcelo-9a-expedicao-gaia-ii-2006` |
 
 ## Próximos
 
