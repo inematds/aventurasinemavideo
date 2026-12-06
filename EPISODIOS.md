@@ -262,6 +262,7 @@ Mais recente no fim. Quem é assinante fica em `privado/` (fora do git).
 | 277 | 05/12/2026 | José Gimenez — Projeto Giro 2000, resgate no Chaco (1999) | [idmat000316](https://aventura.inema.club/mat/idmat000316.htm) | 0036015 | https://www.youtube.com/watch?v=nw5Bophzt8c | `memorias/jose-projeto-giro-2000-2003/` | `output/memorias-aventura-jose-projeto-giro-2000-2003` |
 | 278 | 05/12/2026 | Marcelo Fuzinato — 9ª Expedição GAIA II (2006) | [idmat077888](https://aventura.inema.club/mat/idmat077888.htm) | 0066915 | https://www.youtube.com/watch?v=wmYS9gelV9w | `memorias/marcelo-9a-expedicao-gaia-ii-2006/` | `output/memorias-aventura-marcelo-9a-expedicao-gaia-ii-2006` |
 | 279 | 06/12/2026 | Luiz Fernando — 4ª Expedição Caminho dos Canyons (2008) | [idmat099088](https://aventura.inema.club/mat/idmat099088.htm) | 0078103 | https://www.youtube.com/watch?v=g3P71sjU2T0 | `memorias/luiz-4a-expedicao-caminho-dos-2008/` | `output/memorias-aventura-luiz-4a-expedicao-caminho-dos-2008` |
+| 280 | 06/12/2026 | Beto e Lorenzo Madalosso — Puno e Cuzco de moto (2008) | [idmat102963](https://aventura.inema.club/mat/idmat102963.htm) | 0082803 | https://www.youtube.com/watch?v=dQ-HKGuvuwQ | `memorias/beto-aventura-sobre-duas-rodas-2008/` | `output/memorias-aventura-beto-aventura-sobre-duas-rodas-2008` |
 
 ## Próximos
 
