@@ -266,6 +266,7 @@ Mais recente no fim. Quem é assinante fica em `privado/` (fora do git).
 | 281 | 06/12/2026 | Luis e Vera — Viagem pelas Estradas do Sul (1999) | [idmat016468](https://aventura.inema.club/mat/idmat016468.htm) | 0020567 | https://www.youtube.com/watch?v=alDisGAMbaU | `memorias/luis-viagem-pelas-estradas-do-2005/` | `output/memorias-aventura-luis-viagem-pelas-estradas-do-2005` |
 | 282 | 07/12/2026 | Sandro Oliveira — 9ª Cavalgada Cultural da Costa Doce (2008) | [idmat096930](https://aventura.inema.club/mat/idmat096930.htm) | 0078028 | https://www.youtube.com/watch?v=VT6rcge_lIc | `memorias/sandro-9a-cavalgada-cultural-da-2008/` | `output/memorias-aventura-sandro-9a-cavalgada-cultural-da-2008` |
 | 283 | 07/12/2026 | Ricardo Mendes — de bicicleta pela Patagônia e Terra do Fogo (2011) | [idmat121514](https://aventura.inema.club/mat/idmat121514.htm) | 0096409 | https://www.youtube.com/watch?v=gocRA1GA9a0 | `memorias/patagonia-e-terra-do-2012/` | `output/memorias-aventura-patagonia-e-terra-do-2012` |
+| 284 | 07/12/2026 | Daniel Masiá — de Vespa até Ushuaia (2005) | [idmat075962](https://aventura.inema.club/mat/idmat075962.htm) | 0065275 | https://www.youtube.com/watch?v=lXYoAAThho8 | `memorias/daniel-raid-em-vespa-para-2006/` | `output/memorias-aventura-daniel-raid-em-vespa-para-2006` |
 
 ## Próximos
 
