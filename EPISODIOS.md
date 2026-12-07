@@ -265,6 +265,7 @@ Mais recente no fim. Quem é assinante fica em `privado/` (fora do git).
 | 280 | 06/12/2026 | Beto e Lorenzo Madalosso — Puno e Cuzco de moto (2008) | [idmat102963](https://aventura.inema.club/mat/idmat102963.htm) | 0082803 | https://www.youtube.com/watch?v=dQ-HKGuvuwQ | `memorias/beto-aventura-sobre-duas-rodas-2008/` | `output/memorias-aventura-beto-aventura-sobre-duas-rodas-2008` |
 | 281 | 06/12/2026 | Luis e Vera — Viagem pelas Estradas do Sul (1999) | [idmat016468](https://aventura.inema.club/mat/idmat016468.htm) | 0020567 | https://www.youtube.com/watch?v=alDisGAMbaU | `memorias/luis-viagem-pelas-estradas-do-2005/` | `output/memorias-aventura-luis-viagem-pelas-estradas-do-2005` |
 | 282 | 07/12/2026 | Sandro Oliveira — 9ª Cavalgada Cultural da Costa Doce (2008) | [idmat096930](https://aventura.inema.club/mat/idmat096930.htm) | 0078028 | https://www.youtube.com/watch?v=VT6rcge_lIc | `memorias/sandro-9a-cavalgada-cultural-da-2008/` | `output/memorias-aventura-sandro-9a-cavalgada-cultural-da-2008` |
+| 283 | 07/12/2026 | Ricardo Mendes — de bicicleta pela Patagônia e Terra do Fogo (2011) | [idmat121514](https://aventura.inema.club/mat/idmat121514.htm) | 0096409 | https://www.youtube.com/watch?v=gocRA1GA9a0 | `memorias/patagonia-e-terra-do-2012/` | `output/memorias-aventura-patagonia-e-terra-do-2012` |
 
 ## Próximos
 
