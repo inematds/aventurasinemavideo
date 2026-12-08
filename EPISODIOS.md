@@ -267,6 +267,7 @@ Mais recente no fim. Quem é assinante fica em `privado/` (fora do git).
 | 282 | 07/12/2026 | Sandro Oliveira — 9ª Cavalgada Cultural da Costa Doce (2008) | [idmat096930](https://aventura.inema.club/mat/idmat096930.htm) | 0078028 | https://www.youtube.com/watch?v=VT6rcge_lIc | `memorias/sandro-9a-cavalgada-cultural-da-2008/` | `output/memorias-aventura-sandro-9a-cavalgada-cultural-da-2008` |
 | 283 | 07/12/2026 | Ricardo Mendes — de bicicleta pela Patagônia e Terra do Fogo (2011) | [idmat121514](https://aventura.inema.club/mat/idmat121514.htm) | 0096409 | https://www.youtube.com/watch?v=gocRA1GA9a0 | `memorias/patagonia-e-terra-do-2012/` | `output/memorias-aventura-patagonia-e-terra-do-2012` |
 | 284 | 07/12/2026 | Daniel Masiá — de Vespa até Ushuaia (2005) | [idmat075962](https://aventura.inema.club/mat/idmat075962.htm) | 0065275 | https://www.youtube.com/watch?v=lXYoAAThho8 | `memorias/daniel-raid-em-vespa-para-2006/` | `output/memorias-aventura-daniel-raid-em-vespa-para-2006` |
+| 285 | 08/12/2026 | Euclides e Ângela — Viagem ao paraíso (2003) | [idmat016713](https://aventura.inema.club/mat/idmat016713.htm) | 0022056 | https://www.youtube.com/watch?v=q4Zqdr_0UqQ | `memorias/euclides-viagem-ao-paraiso-2005/` | `output/memorias-aventura-euclides-viagem-ao-paraiso-2005` |
 
 ## Próximos
 
