@@ -270,6 +270,7 @@ Mais recente no fim. Quem é assinante fica em `privado/` (fora do git).
 | 285 | 08/12/2026 | Euclides e Ângela — Viagem ao paraíso (2003) | [idmat016713](https://aventura.inema.club/mat/idmat016713.htm) | 0022056 | https://www.youtube.com/watch?v=q4Zqdr_0UqQ | `memorias/euclides-viagem-ao-paraiso-2005/` | `output/memorias-aventura-euclides-viagem-ao-paraiso-2005` |
 | 286 | 08/12/2026 | Marco Braga — repórter de aventura (2006) | [idmat079018](https://aventura.inema.club/mat/idmat079018.htm) | 0067607 | https://www.youtube.com/watch?v=Rydeo1kOK4g | `memorias/reporter-amar-a-profissao-e-2006/` | `output/memorias-aventura-reporter-amar-a-profissao-e-2006` |
 | 287 | 08/12/2026 | Levis e Valesca — O casal multimídia da aventura (2003) | [idmat021455](https://aventura.inema.club/mat/idmat021455.htm) | 0020948 | https://www.youtube.com/watch?v=J0zzu5iOd64 | `memorias/levis-o-casal-multimidia-da-2005/` | `output/memorias-aventura-levis-o-casal-multimidia-da-2005` |
+| 288 | 09/12/2026 | Celson Weirich — Pretinhas e Borrachudos na Argentina (2007) | [idmat091549](https://aventura.inema.club/mat/idmat091549.htm) | 0074821 | https://www.youtube.com/watch?v=aGgpqfyuHnA | `memorias/celson-pretinhas-e-borrachudos-na-2007/` | `output/memorias-aventura-celson-pretinhas-e-borrachudos-na-2007` |
 
 ## Próximos
 
