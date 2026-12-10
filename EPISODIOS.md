@@ -274,6 +274,7 @@ Mais recente no fim. Quem é assinante fica em `privado/` (fora do git).
 | 289 | 09/12/2026 | Scheila e Rafa — Serra do Rio do Rastro (2007) | [idmat093174](https://aventura.inema.club/mat/idmat093174.htm) | 0075920 | https://www.youtube.com/watch?v=2TACtXY7GuA | `memorias/rafael-serra-do-rio-do-2007/` | `output/memorias-aventura-rafael-serra-do-rio-do-2007` |
 | 290 | 09/12/2026 | Ricardo Medeiros — Rally dos Sertões (2006) | [idmat079068](https://aventura.inema.club/mat/idmat079068.htm) | 0067621 | https://www.youtube.com/watch?v=7N9SqiDcdBw | `memorias/ricardo-rally-dos-sertoes-por-2006/` | `output/memorias-aventura-ricardo-rally-dos-sertoes-por-2006` |
 | 291 | 10/12/2026 | Daiti e Torres — Trip de escalada esportiva na Espanha (2006) | [idmat076663](https://aventura.inema.club/mat/idmat076663.htm) | 0066061 | https://www.youtube.com/watch?v=YxfnjeVUlsY | `memorias/daiti-trip-de-escalada-esportiva-2006/` | `output/memorias-aventura-daiti-trip-de-escalada-esportiva-2006` |
+| 292 | 10/12/2026 | Guilherme Oliveira — 5º Encontro de Voo Livre (2007) | [idmat090884](https://aventura.inema.club/mat/idmat090884.htm) | 0073916 | https://www.youtube.com/watch?v=GBThOFWWBW4 | `memorias/taina-5-encontro-de-voo-2007/` | `output/memorias-aventura-taina-5-encontro-de-voo-2007` |
 
 ## Próximos
 
