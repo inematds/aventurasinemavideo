@@ -278,6 +278,7 @@ Mais recente no fim. Quem é assinante fica em `privado/` (fora do git).
 | 293 | 10/12/2026 | Willian Valverde — Motoviagem à Bahia, Parte II (2008) | [idmat100863](https://aventura.inema.club/mat/idmat100863.htm) | 0080874 | https://www.youtube.com/watch?v=JEGBcT42gqo | `memorias/willian-motoviagem-a-bahia-2008-2008-2/` | `output/memorias-aventura-willian-motoviagem-a-bahia-2008-2008-2` |
 | 294 | 11/12/2026 | Alyson Munari Damiani — Expedição Machu Picchu, Parte I (2006) | [idmat082270](https://aventura.inema.club/mat/idmat082270.htm) | 0068871 | https://www.youtube.com/watch?v=OXLTLWtxg3M | `memorias/alyson-expedicao-machu-picchu-2006/` | `output/memorias-aventura-alyson-expedicao-machu-picchu-2006` |
 | 295 | 11/12/2026 | Renata Falzoni — Homenagem dos ciclistas na Câmara de São Paulo (2010) | [idmat118505](https://aventura.inema.club/mat/idmat118505.htm) | 0093795 | https://www.youtube.com/watch?v=ZC3WBc3yvwU | `memorias/cicloativismo-marca-homenagem-a-2010/` | `output/memorias-aventura-cicloativismo-marca-homenagem-a-2010` |
+| 296 | 11/12/2026 | Rosane — Audax 400 km em 27 horas (2005) | [idmat065673](https://aventura.inema.club/mat/idmat065673.htm) | 0058165 | https://www.youtube.com/watch?v=_YPepoGLffs | `memorias/rosane-rosane-superando-limites-na-2005/` | `output/memorias-aventura-rosane-rosane-superando-limites-na-2005` |
 
 ## Próximos
 
