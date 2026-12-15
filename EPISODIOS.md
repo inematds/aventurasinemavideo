@@ -280,6 +280,7 @@ Mais recente no fim. Quem é assinante fica em `privado/` (fora do git).
 | 295 | 11/12/2026 | Renata Falzoni — Homenagem dos ciclistas na Câmara de São Paulo (2010) | [idmat118505](https://aventura.inema.club/mat/idmat118505.htm) | 0093795 | https://www.youtube.com/watch?v=ZC3WBc3yvwU | `memorias/cicloativismo-marca-homenagem-a-2010/` | `output/memorias-aventura-cicloativismo-marca-homenagem-a-2010` |
 | 296 | 11/12/2026 | Rosane — Audax 400 km em 27 horas (2005) | [idmat065673](https://aventura.inema.club/mat/idmat065673.htm) | 0058165 | https://www.youtube.com/watch?v=_YPepoGLffs | `memorias/rosane-rosane-superando-limites-na-2005/` | `output/memorias-aventura-rosane-rosane-superando-limites-na-2005` |
 | 297 | 14/12/2026 | Bali Freeride Nations Cup — jet ski nas ondas de Bali (2006) | [idmat079127](https://aventura.inema.club/mat/idmat079127.htm) | 0067557 | https://www.youtube.com/watch?v=DQU-C71JWjk | `memorias/bali-bali-freeride-nations-cup-2006/` | `output/memorias-aventura-bali-bali-freeride-nations-cup-2006` |
+| 298 | 15/12/2026 | Eco Adventure — cicloturismo na eclusa do Jacuí (2002) | [idmat012183](https://aventura.inema.club/mat/idmat012183.htm) | 0022073 | https://www.youtube.com/watch?v=geWWp7vdzdI | `memorias/federacao-cicloturismo-na-eclusa-do-2002/` | `output/memorias-aventura-federacao-cicloturismo-na-eclusa-do-2002` |
 
 ## Próximos
 
