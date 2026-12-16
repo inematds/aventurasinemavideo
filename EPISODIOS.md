@@ -283,6 +283,7 @@ Mais recente no fim. Quem é assinante fica em `privado/` (fora do git).
 | 298 | 15/12/2026 | Eco Adventure — cicloturismo na eclusa do Jacuí (2002) | [idmat012183](https://aventura.inema.club/mat/idmat012183.htm) | 0022073 | https://www.youtube.com/watch?v=geWWp7vdzdI | `memorias/federacao-cicloturismo-na-eclusa-do-2002/` | `output/memorias-aventura-federacao-cicloturismo-na-eclusa-do-2002` |
 | 299 | 15/12/2026 | Enduro dos Vinhedos — a volta da prova mais dura do Brasil (2010) | [idmat117627](https://aventura.inema.club/mat/idmat117627.htm) | 0093313 | https://www.youtube.com/watch?v=iVrcDA4w19w | `memorias/enduro-dos-vinhedos-2010-2010/` | `output/memorias-aventura-enduro-dos-vinhedos-2010-2010` |
 | 300 | 15/12/2026 | Veloterra em Arvorezinha — a última etapa do Regional Planalto (2002) | [idmat015447](https://aventura.inema.club/mat/idmat015447.htm) | 0038040 | https://www.youtube.com/watch?v=qWt_-MFXf14 | `memorias/jair-6a-etapa-do-regional-2003/` | `output/memorias-aventura-jair-6a-etapa-do-regional-2003` |
+| 301 | 16/12/2026 | Rip Curl Grom Search — a abertura na Guarda do Embaú (2007) | [idmat083258](https://aventura.inema.club/mat/idmat083258.htm) | 0070536 | https://www.youtube.com/watch?v=y5xveFnFTGI | `memorias/fabio-8o-rip-curl-grom-2007/` | `output/memorias-aventura-fabio-8o-rip-curl-grom-2007` |
 
 ## Próximos
 
