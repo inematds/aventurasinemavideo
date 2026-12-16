@@ -285,6 +285,7 @@ Mais recente no fim. Quem é assinante fica em `privado/` (fora do git).
 | 300 | 15/12/2026 | Veloterra em Arvorezinha — a última etapa do Regional Planalto (2002) | [idmat015447](https://aventura.inema.club/mat/idmat015447.htm) | 0038040 | https://www.youtube.com/watch?v=qWt_-MFXf14 | `memorias/jair-6a-etapa-do-regional-2003/` | `output/memorias-aventura-jair-6a-etapa-do-regional-2003` |
 | 301 | 16/12/2026 | Rip Curl Grom Search — a abertura na Guarda do Embaú (2007) | [idmat083258](https://aventura.inema.club/mat/idmat083258.htm) | 0070536 | https://www.youtube.com/watch?v=y5xveFnFTGI | `memorias/fabio-8o-rip-curl-grom-2007/` | `output/memorias-aventura-fabio-8o-rip-curl-grom-2007` |
 | 302 | 16/12/2026 | João Ricardo e Guilherme — de moto de Curitiba a Buenos Aires (2011) | [idmat118621](https://aventura.inema.club/mat/idmat118621.htm) | 0093921 | https://www.youtube.com/watch?v=7GpThVWjM5c | `memorias/motoviagem-de-curitiba-a-2011/` | `output/memorias-aventura-motoviagem-de-curitiba-a-2011` |
+| 303 | 16/12/2026 | Laury — Gaúchos na festa dos 100 anos da Harley-Davidson (2003) | [idmat021902](https://aventura.inema.club/mat/idmat021902.htm) | 0020854 | https://www.youtube.com/watch?v=7UR9wZCRMaQ | `memorias/laury-gauchos-na-festa-oficial-2003/` | `output/memorias-aventura-laury-gauchos-na-festa-oficial-2003` |
 
 ## Próximos
 
