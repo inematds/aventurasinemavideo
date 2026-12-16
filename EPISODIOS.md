@@ -284,6 +284,7 @@ Mais recente no fim. Quem é assinante fica em `privado/` (fora do git).
 | 299 | 15/12/2026 | Enduro dos Vinhedos — a volta da prova mais dura do Brasil (2010) | [idmat117627](https://aventura.inema.club/mat/idmat117627.htm) | 0093313 | https://www.youtube.com/watch?v=iVrcDA4w19w | `memorias/enduro-dos-vinhedos-2010-2010/` | `output/memorias-aventura-enduro-dos-vinhedos-2010-2010` |
 | 300 | 15/12/2026 | Veloterra em Arvorezinha — a última etapa do Regional Planalto (2002) | [idmat015447](https://aventura.inema.club/mat/idmat015447.htm) | 0038040 | https://www.youtube.com/watch?v=qWt_-MFXf14 | `memorias/jair-6a-etapa-do-regional-2003/` | `output/memorias-aventura-jair-6a-etapa-do-regional-2003` |
 | 301 | 16/12/2026 | Rip Curl Grom Search — a abertura na Guarda do Embaú (2007) | [idmat083258](https://aventura.inema.club/mat/idmat083258.htm) | 0070536 | https://www.youtube.com/watch?v=y5xveFnFTGI | `memorias/fabio-8o-rip-curl-grom-2007/` | `output/memorias-aventura-fabio-8o-rip-curl-grom-2007` |
+| 302 | 16/12/2026 | João Ricardo e Guilherme — de moto de Curitiba a Buenos Aires (2011) | [idmat118621](https://aventura.inema.club/mat/idmat118621.htm) | 0093921 | https://www.youtube.com/watch?v=7GpThVWjM5c | `memorias/motoviagem-de-curitiba-a-2011/` | `output/memorias-aventura-motoviagem-de-curitiba-a-2011` |
 
 ## Próximos
 
