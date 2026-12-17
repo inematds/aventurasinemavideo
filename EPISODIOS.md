@@ -288,6 +288,7 @@ Mais recente no fim. Quem é assinante fica em `privado/` (fora do git).
 | 303 | 16/12/2026 | Laury — Gaúchos na festa dos 100 anos da Harley-Davidson (2003) | [idmat021902](https://aventura.inema.club/mat/idmat021902.htm) | 0020854 | https://www.youtube.com/watch?v=7UR9wZCRMaQ | `memorias/laury-gauchos-na-festa-oficial-2003/` | `output/memorias-aventura-laury-gauchos-na-festa-oficial-2003` |
 | 304 | 17/12/2026 | Guasca Rugby Clube — Entrevista com o time de Porto Alegre (2013) | [idmat123648](https://aventura.inema.club/mat/idmat123648.htm) | 0098667 | https://www.youtube.com/watch?v=IdnOu2kf6Bo | `memorias/entrevista-com-o-guasca-2013/` | `output/memorias-aventura-entrevista-com-o-guasca-2013` |
 | 305 | 17/12/2026 | Ricardo Wanke de Melo — Trilha Inca, Parte II (2002) | [idmat014080](https://aventura.inema.club/mat/idmat014080.htm) | 0037845 | https://www.youtube.com/watch?v=ks5zwBIMdXg | `memorias/ricardo-trilha-inca-parte-2002-2/` | `output/memorias-aventura-ricardo-trilha-inca-parte-2002-2` |
+| 306 | 17/12/2026 | Reinaldo Cangueiro — currículo de um piloto de jet ski (2003) | [idmat015977](https://aventura.inema.club/mat/idmat015977.htm) | 0038107 | https://www.youtube.com/watch?v=HItK3UJ5Uq8 | `memorias/reinaldo-curriculo-do-cangueiro-piloto-2003/` | `output/memorias-aventura-reinaldo-curriculo-do-cangueiro-piloto-2003` |
 
 ## Próximos
 
