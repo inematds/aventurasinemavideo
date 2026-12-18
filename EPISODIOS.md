@@ -291,6 +291,7 @@ Mais recente no fim. Quem é assinante fica em `privado/` (fora do git).
 | 306 | 17/12/2026 | Reinaldo Cangueiro — currículo de um piloto de jet ski (2003) | [idmat015977](https://aventura.inema.club/mat/idmat015977.htm) | 0038107 | https://www.youtube.com/watch?v=HItK3UJ5Uq8 | `memorias/reinaldo-curriculo-do-cangueiro-piloto-2003/` | `output/memorias-aventura-reinaldo-curriculo-do-cangueiro-piloto-2003` |
 | 307 | 18/12/2026 | Enduro da Independência — 20 anos nos passos de Dom Pedro (2002) | [idmat011656](https://aventura.inema.club/mat/idmat011656.htm) | 0022418 | https://www.youtube.com/watch?v=WPof-QBPfv0 | `memorias/patricia-independencia-2002-2003/` | `output/memorias-aventura-patricia-independencia-2002-2003` |
 | 308 | 18/12/2026 | Luís Fragoso — A final do Mundial de Free Ride de jet ski (2006) | [idmat082252](https://aventura.inema.club/mat/idmat082252.htm) | 0069408 | https://www.youtube.com/watch?v=ZqbjccEEqMU | `memorias/luis-ultima-prova-do-mundial-2006/` | `output/memorias-aventura-luis-ultima-prova-do-mundial-2006` |
+| 309 | 18/12/2026 | Pheyjão Guardião — Urubici e Serra do Rio do Rastro de moto (2007) | [idmat093285](https://aventura.inema.club/mat/idmat093285.htm) | 0076162 | https://www.youtube.com/watch?v=RJ0iSMyMn-Q | `memorias/elvis-urubi-e-serra-do-2007/` | `output/memorias-aventura-elvis-urubi-e-serra-do-2007` |
 
 ## Próximos
 
