@@ -294,6 +294,7 @@ Mais recente no fim. Quem é assinante fica em `privado/` (fora do git).
 | 309 | 18/12/2026 | Pheyjão Guardião — Urubici e Serra do Rio do Rastro de moto (2007) | [idmat093285](https://aventura.inema.club/mat/idmat093285.htm) | 0076162 | https://www.youtube.com/watch?v=RJ0iSMyMn-Q | `memorias/elvis-urubi-e-serra-do-2007/` | `output/memorias-aventura-elvis-urubi-e-serra-do-2007` |
 | 310 | 19/12/2026 | Eliézer Bueno — 3ª etapa da Volta Ciclística da Cidade Morena (2008) | [idmat100254](https://aventura.inema.club/mat/idmat100254.htm) | 0080322 | https://www.youtube.com/watch?v=T86UaLTH4SE | `memorias/eliezer-3a-etapa-da-2a-2008/` | `output/memorias-aventura-eliezer-3a-etapa-da-2a-2008` |
 | 311 | 20/12/2026 | Nei — saindo do Chile de navio, em Valparaíso (2012) | [idmat121834](https://aventura.inema.club/mat/idmat121834.htm) | 0096753 | https://www.youtube.com/watch?v=9_mptINNWO4 | `memorias/dia-14-02-saindo-2012/` | `output/memorias-aventura-dia-14-02-saindo-2012` |
+| 312 | 20/12/2026 | Robson — Dos Pampas ao Pacífico, os primeiros dias (2009) | [idmat112570](https://aventura.inema.club/mat/idmat112570.htm) | 0089832 | https://www.youtube.com/watch?v=o0nhfRJDBHk | `memorias/primeiros-dias-da-aventura-2010/` | `output/memorias-aventura-primeiros-dias-da-aventura-2010` |
 
 ## Próximos
 
