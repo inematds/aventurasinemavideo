@@ -296,6 +296,7 @@ Mais recente no fim. Quem é assinante fica em `privado/` (fora do git).
 | 311 | 20/12/2026 | Nei — saindo do Chile de navio, em Valparaíso (2012) | [idmat121834](https://aventura.inema.club/mat/idmat121834.htm) | 0096753 | https://www.youtube.com/watch?v=9_mptINNWO4 | `memorias/dia-14-02-saindo-2012/` | `output/memorias-aventura-dia-14-02-saindo-2012` |
 | 312 | 20/12/2026 | Robson — Dos Pampas ao Pacífico, os primeiros dias (2009) | [idmat112570](https://aventura.inema.club/mat/idmat112570.htm) | 0089832 | https://www.youtube.com/watch?v=o0nhfRJDBHk | `memorias/primeiros-dias-da-aventura-2010/` | `output/memorias-aventura-primeiros-dias-da-aventura-2010` |
 | 313 | 20/12/2026 | Enduro da Independência — quase mil quilômetros de trilha (2001) | [idmat005744](https://aventura.inema.club/mat/idmat005744.htm) | 0018647 | https://www.youtube.com/watch?v=lqDd3DnnZDg | `memorias/bruno-independencia-2001-2001/` | `output/memorias-aventura-bruno-independencia-2001-2001` |
+| 314 | 21/12/2026 | Cristiane e Alexandre Rech — a primeira vez como navegadora (2003) | [idmat019375](https://aventura.inema.club/mat/idmat019375.htm) | 0037473 | https://www.youtube.com/watch?v=XVTYAMdxHuw | `memorias/alexandre-o-primeiro-passeio-de-2003/` | `output/memorias-aventura-alexandre-o-primeiro-passeio-de-2003` |
 
 ## Próximos
 
