@@ -297,6 +297,7 @@ Mais recente no fim. Quem é assinante fica em `privado/` (fora do git).
 | 312 | 20/12/2026 | Robson — Dos Pampas ao Pacífico, os primeiros dias (2009) | [idmat112570](https://aventura.inema.club/mat/idmat112570.htm) | 0089832 | https://www.youtube.com/watch?v=o0nhfRJDBHk | `memorias/primeiros-dias-da-aventura-2010/` | `output/memorias-aventura-primeiros-dias-da-aventura-2010` |
 | 313 | 20/12/2026 | Enduro da Independência — quase mil quilômetros de trilha (2001) | [idmat005744](https://aventura.inema.club/mat/idmat005744.htm) | 0018647 | https://www.youtube.com/watch?v=lqDd3DnnZDg | `memorias/bruno-independencia-2001-2001/` | `output/memorias-aventura-bruno-independencia-2001-2001` |
 | 314 | 21/12/2026 | Cristiane e Alexandre Rech — a primeira vez como navegadora (2003) | [idmat019375](https://aventura.inema.club/mat/idmat019375.htm) | 0037473 | https://www.youtube.com/watch?v=XVTYAMdxHuw | `memorias/alexandre-o-primeiro-passeio-de-2003/` | `output/memorias-aventura-alexandre-o-primeiro-passeio-de-2003` |
+| 315 | 22/12/2026 | Milton — O Nordestão do Moto Clube Sulistas (2002) | [idmat011421](https://aventura.inema.club/mat/idmat011421.htm) | 0023181 | https://www.youtube.com/watch?v=fzrJD3pWQVw | `memorias/milton-moto-clube-sulistas-em-2002/` | `output/memorias-aventura-milton-moto-clube-sulistas-em-2002` |
 
 ## Próximos
 
