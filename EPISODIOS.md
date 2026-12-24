@@ -304,6 +304,7 @@ Mais recente no fim. Quem é assinante fica em `privado/` (fora do git).
 | 319 | 23/12/2026 | Rui e Luiz Eduardo — tentativa de recorde de balão (2001) | [idmat003922](https://aventura.inema.club/mat/idmat003922.htm) | 0036080 | https://www.youtube.com/watch?v=WdL04em9Xfw | `memorias/sueli-tentativa-de-recorde-com-2001/` | `output/memorias-aventura-sueli-tentativa-de-recorde-com-2001` |
 | 320 | 23/12/2026 | Carlos — POA a Arambaré numa lancha de 16 pés (2003) | [idmat017253](https://aventura.inema.club/mat/idmat017253.htm) | 0021649 | https://www.youtube.com/watch?v=KFQ6cb0MKio | `memorias/carlos-poa-a-arambare-2003/` | `output/memorias-aventura-carlos-poa-a-arambare-2003` |
 | 321 | 24/12/2026 | Paulo Sanchez — Ciclotur Caminhos Caipiras a Nova Gokula (2010) | [idmat117293](https://aventura.inema.club/mat/idmat117293.htm) | 0092897 | https://www.youtube.com/watch?v=y8fGdHN8a2I | `memorias/veja-como-foi-o-2010/` | `output/memorias-aventura-veja-como-foi-o-2010` |
+| 322 | 24/12/2026 | Castrotur — História da Cidade de Castro (2004) | [idmat023473](https://aventura.inema.club/mat/idmat023473.htm) | 0039577 | https://www.youtube.com/watch?v=RFUCQcWZ_7c | `memorias/dr-historia-da-cidade-de-2005/` | `output/memorias-aventura-dr-historia-da-cidade-de-2005` |
 
 ## Próximos
 
