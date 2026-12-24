@@ -303,6 +303,7 @@ Mais recente no fim. Quem é assinante fica em `privado/` (fora do git).
 | 318 | 23/12/2026 | André Issi — Uma grande aventura em um veleiro, Parte 2 (2008) | [idmat101053](https://aventura.inema.club/mat/idmat101053.htm) | 0081057 | https://www.youtube.com/watch?v=WveDptrn7Go | `memorias/roni-uma-grande-aventura-em-2008/` | `output/memorias-aventura-roni-uma-grande-aventura-em-2008` |
 | 319 | 23/12/2026 | Rui e Luiz Eduardo — tentativa de recorde de balão (2001) | [idmat003922](https://aventura.inema.club/mat/idmat003922.htm) | 0036080 | https://www.youtube.com/watch?v=WdL04em9Xfw | `memorias/sueli-tentativa-de-recorde-com-2001/` | `output/memorias-aventura-sueli-tentativa-de-recorde-com-2001` |
 | 320 | 23/12/2026 | Carlos — POA a Arambaré numa lancha de 16 pés (2003) | [idmat017253](https://aventura.inema.club/mat/idmat017253.htm) | 0021649 | https://www.youtube.com/watch?v=KFQ6cb0MKio | `memorias/carlos-poa-a-arambare-2003/` | `output/memorias-aventura-carlos-poa-a-arambare-2003` |
+| 321 | 24/12/2026 | Paulo Sanchez — Ciclotur Caminhos Caipiras a Nova Gokula (2010) | [idmat117293](https://aventura.inema.club/mat/idmat117293.htm) | 0092897 | https://www.youtube.com/watch?v=y8fGdHN8a2I | `memorias/veja-como-foi-o-2010/` | `output/memorias-aventura-veja-como-foi-o-2010` |
 
 ## Próximos
 
