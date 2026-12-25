@@ -307,6 +307,7 @@ Mais recente no fim. Quem é assinante fica em `privado/` (fora do git).
 | 322 | 24/12/2026 | Castrotur — História da Cidade de Castro (2004) | [idmat023473](https://aventura.inema.club/mat/idmat023473.htm) | 0039577 | https://www.youtube.com/watch?v=RFUCQcWZ_7c | `memorias/dr-historia-da-cidade-de-2005/` | `output/memorias-aventura-dr-historia-da-cidade-de-2005` |
 | 323 | 25/12/2026 | Nei Maldaner — P.E.I. 2008: a cidade de Quebec (2008) | [idmat103190](https://aventura.inema.club/mat/idmat103190.htm) | 0082391 | https://www.youtube.com/watch?v=4SMmWICZo98 | `memorias/10-p-e-i-2008-2008/` | `output/memorias-aventura-10-p-e-i-2008-2008` |
 | 324 | 25/12/2026 | Juca Bala — 2ª Etapa do Cross Country Turbo Moto (2002) | [idmat008852](https://aventura.inema.club/mat/idmat008852.htm) | 0037064 | https://www.youtube.com/watch?v=UqrcH5nqdSE | `memorias/silvio-2a-etapa-do-c-2002/` | `output/memorias-aventura-silvio-2a-etapa-do-c-2002` |
+| 325 | 25/12/2026 | bttarouca — Expedição Arouca/Portugal: Aldeias Históricas de bicicleta (2008) | [idmat101426](https://aventura.inema.club/mat/idmat101426.htm) | 0081435 | https://www.youtube.com/watch?v=CYrO_JPxyK8 | `memorias/bttarouca-expedicao-arouca-portugal-2008-2008/` | `output/memorias-aventura-bttarouca-expedicao-arouca-portugal-2008-2008` |
 
 ## Próximos
 
