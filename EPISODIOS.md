@@ -309,6 +309,7 @@ Mais recente no fim. Quem é assinante fica em `privado/` (fora do git).
 | 324 | 25/12/2026 | Juca Bala — 2ª Etapa do Cross Country Turbo Moto (2002) | [idmat008852](https://aventura.inema.club/mat/idmat008852.htm) | 0037064 | https://www.youtube.com/watch?v=UqrcH5nqdSE | `memorias/silvio-2a-etapa-do-c-2002/` | `output/memorias-aventura-silvio-2a-etapa-do-c-2002` |
 | 325 | 25/12/2026 | bttarouca — Expedição Arouca/Portugal: Aldeias Históricas de bicicleta (2008) | [idmat101426](https://aventura.inema.club/mat/idmat101426.htm) | 0081435 | https://www.youtube.com/watch?v=CYrO_JPxyK8 | `memorias/bttarouca-expedicao-arouca-portugal-2008-2008/` | `output/memorias-aventura-bttarouca-expedicao-arouca-portugal-2008-2008` |
 | 326 | 26/12/2026 | Henrique — Viagem de moto ao Salto do Yucumã (2006) | [idmat074070](https://aventura.inema.club/mat/idmat074070.htm) | 0064191 | https://www.youtube.com/watch?v=8uLGD9lObK8 | `memorias/henrique-viagem-para-salto-do-2006/` | `output/memorias-aventura-henrique-viagem-para-salto-do-2006` |
+| 327 | 26/12/2026 | Ziptrek Ecotours — Copas das árvores em Whistler (2008) | [idmat095339](https://aventura.inema.club/mat/idmat095339.htm) | 0077051 | https://www.youtube.com/watch?v=0DPAgCq5M28 | `memorias/david-ziptrek-ecotours-em-whistler-blackcomb-200/` | `output/memorias-aventura-david-ziptrek-ecotours-em-whistler-blackcomb-200` |
 
 ## Próximos
 
