@@ -310,6 +310,7 @@ Mais recente no fim. Quem é assinante fica em `privado/` (fora do git).
 | 325 | 25/12/2026 | bttarouca — Expedição Arouca/Portugal: Aldeias Históricas de bicicleta (2008) | [idmat101426](https://aventura.inema.club/mat/idmat101426.htm) | 0081435 | https://www.youtube.com/watch?v=CYrO_JPxyK8 | `memorias/bttarouca-expedicao-arouca-portugal-2008-2008/` | `output/memorias-aventura-bttarouca-expedicao-arouca-portugal-2008-2008` |
 | 326 | 26/12/2026 | Henrique — Viagem de moto ao Salto do Yucumã (2006) | [idmat074070](https://aventura.inema.club/mat/idmat074070.htm) | 0064191 | https://www.youtube.com/watch?v=8uLGD9lObK8 | `memorias/henrique-viagem-para-salto-do-2006/` | `output/memorias-aventura-henrique-viagem-para-salto-do-2006` |
 | 327 | 26/12/2026 | Ziptrek Ecotours — Copas das árvores em Whistler (2008) | [idmat095339](https://aventura.inema.club/mat/idmat095339.htm) | 0077051 | https://www.youtube.com/watch?v=0DPAgCq5M28 | `memorias/david-ziptrek-ecotours-em-whistler-blackcomb-200/` | `output/memorias-aventura-david-ziptrek-ecotours-em-whistler-blackcomb-200` |
+| 328 | 26/12/2026 | 12 Horas de Tarumã — a vitória do carro 99 (2002) | [idmat014929](https://aventura.inema.club/mat/idmat014929.htm) | 0037949 | https://www.youtube.com/watch?v=HVyL4oee7Zw | `memorias/paulo-12-horas-de-taruma-2002/` | `output/memorias-aventura-paulo-12-horas-de-taruma-2002` |
 
 ## Próximos
 
