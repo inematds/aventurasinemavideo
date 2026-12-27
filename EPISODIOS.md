@@ -313,6 +313,7 @@ Mais recente no fim. Quem é assinante fica em `privado/` (fora do git).
 | 328 | 26/12/2026 | 12 Horas de Tarumã — a vitória do carro 99 (2002) | [idmat014929](https://aventura.inema.club/mat/idmat014929.htm) | 0037949 | https://www.youtube.com/watch?v=HVyL4oee7Zw | `memorias/paulo-12-horas-de-taruma-2002/` | `output/memorias-aventura-paulo-12-horas-de-taruma-2002` |
 | 329 | 27/12/2026 | Alberto Rech — os 100 anos da Harley-Davidson (2003) | [idmat020393](https://aventura.inema.club/mat/idmat020393.htm) | 0020978 | https://www.youtube.com/watch?v=QCZP-lzXXmQ | `memorias/alberto-100-anos-da-harley-2003/` | `output/memorias-aventura-alberto-100-anos-da-harley-2003` |
 | 330 | 27/12/2026 | Luiz — Viagem de Aposentado de moto pelo Sul (2009) | [idmat106003](https://aventura.inema.club/mat/idmat106003.htm) | 0084960 | https://www.youtube.com/watch?v=-S4nNAonamw | `memorias/luiz-viagem-de-aposentado-2008-2009/` | `output/memorias-aventura-luiz-viagem-de-aposentado-2008-2009` |
+| 331 | 27/12/2026 | Rubens — Sozinho nos Desertos da América Latina de moto (2010) | [idmat121472](https://aventura.inema.club/mat/idmat121472.htm) | 0088757 | https://www.youtube.com/watch?v=VM_sKaowxfE | `memorias/sozinho-nos-desertos-da-2012/` | `output/memorias-aventura-sozinho-nos-desertos-da-2012` |
 
 ## Próximos
 
