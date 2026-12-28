@@ -315,6 +315,7 @@ Mais recente no fim. Quem é assinante fica em `privado/` (fora do git).
 | 330 | 27/12/2026 | Luiz — Viagem de Aposentado de moto pelo Sul (2009) | [idmat106003](https://aventura.inema.club/mat/idmat106003.htm) | 0084960 | https://www.youtube.com/watch?v=-S4nNAonamw | `memorias/luiz-viagem-de-aposentado-2008-2009/` | `output/memorias-aventura-luiz-viagem-de-aposentado-2008-2009` |
 | 331 | 27/12/2026 | Rubens — Sozinho nos Desertos da América Latina de moto (2010) | [idmat121472](https://aventura.inema.club/mat/idmat121472.htm) | 0088757 | https://www.youtube.com/watch?v=VM_sKaowxfE | `memorias/sozinho-nos-desertos-da-2012/` | `output/memorias-aventura-sozinho-nos-desertos-da-2012` |
 | 332 | 28/12/2026 | Heino — Moto Viagem América do Sul, da Colômbia à Venezuela (2008) | [idmat102228](https://aventura.inema.club/mat/idmat102228.htm) | 0082052 | https://www.youtube.com/watch?v=2Bq4laGwwUA | `memorias/heino-moto-viagem-america-do-2008/` | `output/memorias-aventura-heino-moto-viagem-america-do-2008` |
+| 333 | 28/12/2026 | Jayme, Aury, Roberto e Aline — Rally da Graciosa (2002) | [idmat010905](https://aventura.inema.club/mat/idmat010905.htm) | 0021524 | https://www.youtube.com/watch?v=dZBRZ8JQjxE | `memorias/adriana-campeonato-brasileiro-de-rally-2002/` | `output/memorias-aventura-adriana-campeonato-brasileiro-de-rally-2002` |
 
 ## Próximos
 
