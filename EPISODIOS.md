@@ -317,6 +317,7 @@ Mais recente no fim. Quem é assinante fica em `privado/` (fora do git).
 | 332 | 28/12/2026 | Heino — Moto Viagem América do Sul, da Colômbia à Venezuela (2008) | [idmat102228](https://aventura.inema.club/mat/idmat102228.htm) | 0082052 | https://www.youtube.com/watch?v=2Bq4laGwwUA | `memorias/heino-moto-viagem-america-do-2008/` | `output/memorias-aventura-heino-moto-viagem-america-do-2008` |
 | 333 | 28/12/2026 | Jayme, Aury, Roberto e Aline — Rally da Graciosa (2002) | [idmat010905](https://aventura.inema.club/mat/idmat010905.htm) | 0021524 | https://www.youtube.com/watch?v=dZBRZ8JQjxE | `memorias/adriana-campeonato-brasileiro-de-rally-2002/` | `output/memorias-aventura-adriana-campeonato-brasileiro-de-rally-2002` |
 | 334 | 28/12/2026 | Roberto Godoy — Escalada do Aconcágua (1998) | [idmat000064](https://aventura.inema.club/mat/idmat000064.htm) | 0036025 | https://www.youtube.com/watch?v=rHnIAAVypgA | `memorias/roberto-confraternizacao-mafra-2003/` | `output/memorias-aventura-roberto-confraternizacao-mafra-2003` |
+| 335 | 29/12/2026 | Fabiano — Aventura 4x4 pelo Chile e Argentina (2003) | [idmat020530](https://aventura.inema.club/mat/idmat020530.htm) | 0022260 | https://www.youtube.com/watch?v=LZ4GtpjgUdI | `memorias/fabiano-aventura-4x4-pelo-chile-2003/` | `output/memorias-aventura-fabiano-aventura-4x4-pelo-chile-2003` |
 
 ## Próximos
 
