@@ -320,6 +320,7 @@ Mais recente no fim. Quem é assinante fica em `privado/` (fora do git).
 | 335 | 29/12/2026 | Fabiano — Aventura 4x4 pelo Chile e Argentina (2003) | [idmat020530](https://aventura.inema.club/mat/idmat020530.htm) | 0022260 | https://www.youtube.com/watch?v=LZ4GtpjgUdI | `memorias/fabiano-aventura-4x4-pelo-chile-2003/` | `output/memorias-aventura-fabiano-aventura-4x4-pelo-chile-2003` |
 | 336 | 29/12/2026 | Patrícia — de moto ao 3º Mega Show em Melo, no Uruguai (2006) | [idmat081415](https://aventura.inema.club/mat/idmat081415.htm) | 0069176 | https://www.youtube.com/watch?v=hQf5az0Ip5U | `memorias/patricia-3o-mega-show-em-2006/` | `output/memorias-aventura-patricia-3o-mega-show-em-2006` |
 | 337 | 30/12/2026 | Maurício Souza — hexacampeão no Circuito Brasileiro de Canoagem Onda (2003) | [idmat016659](https://aventura.inema.club/mat/idmat016659.htm) | 0038295 | https://www.youtube.com/watch?v=6j06K_4Aj38 | `memorias/mauricio-circ-brasileiro-de-canoagem-2003/` | `output/memorias-aventura-mauricio-circ-brasileiro-de-canoagem-2003` |
+| 338 | 30/12/2026 | Baró — Aventura Extrema em Santa Catarina (2004) | [idmat022836](https://aventura.inema.club/mat/idmat022836.htm) | 0019002 | https://www.youtube.com/watch?v=Vl_c6xL_HIA | `memorias/baro-aventura-extrema-em-santa-2004/` | `output/memorias-aventura-baro-aventura-extrema-em-santa-2004` |
 
 ## Próximos
 
